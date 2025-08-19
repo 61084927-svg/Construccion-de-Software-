@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografía: Construcción de Software</title>
+    <!-- Vincula tu archivo CSS aquí para estilos avanzados. Ejemplo: <link rel="stylesheet" href="style.css"> -->
+    <style>
+        /* Estilos básicos para la infografía (se recomienda un archivo CSS externo para un diseño completo) */
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f0f2f5;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+        }
+        .infographic-container {
+            max-width: 900px;
+            width: 100%;
+            margin: 30px 0;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            position: relative;
+            overflow: hidden;
+            border: 1px solid #e0e0e0;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            background-color: #007bff;
+            color: #fff;
+            padding: 25px 0;
+            margin: -40px -40px 40px -40px;
+            border-top-left-radius: 12px;
+            border-top-right-radius: 12px;
+        }
+        header h1 {
+            font-size: 2.8em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        .section {
+            margin-bottom: 35px;
+            padding: 25px;
+            border-radius: 10px;
+            background-color: #e6f3ff;
+            border: 1px solid #cce7ff;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+        .section h2 {
+            color: #0056b3;
+            font-size: 2em;
+            margin-top: 0;
+            border-bottom: 3px solid #007bff;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        .section h3 {
+            color: #004085;
+            font-size: 1.5em;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        .section p {
+            margin-bottom: 15px;
+        }
+        .section ul {
+            list-style-type: disc;
+            margin-left: 25px;
+            padding: 0;
+        }
+        .section ul li {
+            margin-bottom: 10px;
+        }
+        .highlight {
+            font-weight: bold;
+            color: #d9534f; /* Un color de énfasis */
+        }
+        .citation {
+            font-size: 0.75em;
+            color: #6c757d;
+            vertical-align: super;
+            margin-left: 3px;
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.85em;
+            color: #6c757d;
+            border-top: 1px dashed #ced4da;
+            padding-top: 25px;
+        }
+    </style>
+</head>
+<body>
+    <div class="infographic-container">
+        <header>
+            <h1>Construcción de Software: Fundamentos, Prácticas y Calidad</h1>
+            <p>Una guía esencial para la creación de software robusto y eficiente.</p>
+        </header>
+
+        <main>
+            <section class="section">
+                <h2>¿Qué es la Construcción de Software?</h2>
+                <p>La construcción de software se define como la <strong class="highlight">creación detallada de software significativo en operación</strong>, a través de una combinación de actividades como la prevención de defectos, codificación, verificación y certificación de calidad<span class="citation">[1, 2]</span>. Es el proceso de crear software funcional mediante la codificación y la integración<span class="citation">[3]</span>.</p>
+                <p>Implica transformar el diseño del software en código ejecutable e integrar componentes individuales en un todo funcional<span class="citation">[4]</span>. Se considera una actividad fundamental en la mayoría de los ciclos de vida del desarrollo de software, siguiendo las fases de diseño y análisis de requisitos<span class="citation">[4]</span>.</p>
+            </section>
+
+            <section class="section">
+                <h2>Actividades Clave en la Construcción del Software</h2>
+                <ul>
+                    <li><strong>Codificación:</strong> Incluye la elección de nombres, la organización lógica del código, la modularidad, el manejo de errores, la gestión de recursos, la seguridad y la documentación<span class="citation">[5, 6]</span>.</li>
+                    <li><strong>Integración:</strong> Combinar las partes construidas por separado, planificando la secuencia y los andamios para las versiones intermedias del software<span class="citation">[7, 8]</span>.</li>
+                    <li><strong>Pruebas:</strong> Realización de pruebas unitarias y de integración, a menudo por el mismo desarrollador, para reducir el tiempo entre la inserción de lógica defectuosa y su detección<span class="citation">[7, 9]</span>.</li>
+                    <li><strong>Reutilización:</strong> Consiste en la selección de código reutilizable, la evaluación de su reusabilidad y el reporte de métricas de reutilización<span class="citation">[10]</span>.</li>
+                    <li><strong>Aseguramiento de Calidad:</strong> Técnicas como la inspección formal de código (con una tasa de detección de defectos del 60%) y revisiones técnicas para asegurar la calidad a medida que se construye el software<span class="citation">[10-12]</span>.</li>
+                    <li><strong>Rediseño:</strong> Modificaciones de diseño que se pueden realizar durante la construcción para corregir deficiencias imprevistas en el diseño original<span class="citation">[13]</span>.</li>
+                </ul>
+            </section>
+
+            <section class="section">
+                <h2>Mejores Prácticas en la Construcción</h2>
+                <h3>Minimizar la Complejidad</h3>
+                <p>Es fundamental para que el código sea comprensible y fácil de probar. Esto se logra mediante el diseño modular, la alta cohesión (un módulo realiza una única tarea específica) y el bajo acoplamiento (poca interdependencia entre módulos)<span class="citation">[14-18]</span>.</p>
+                <h3>Anticipar el Cambio</h3>
+                <p>Ayuda a construir software extensible que pueda mejorarse sin alterar el diseño inherente. El control de versiones es un aspecto fundamental en la prevención del cambio<span class="citation">[16, 18-21]</span>.</p>
+                <h3>Construir para la Verificación</h3>
+                <p>Significa diseñar el software de tal modo que las fallas puedan ser detectadas fácilmente, utilizando estándares de código, pruebas unitarias y automatizadas, y un uso restringido de estructuras complejas<span class="citation">[22-25]</span>.</p>
+                <h3>Ocultamiento de Información</h3>
+                <p>Técnica de diseño que facilita la modificación de programas grandes<span class="citation">[26]</span>.</p>
+                <h3>Reutilización</h3>
+                <p>Permite obtener importantes beneficios en productividad, calidad y costos. Se logra reutilizando activos de software existentes y diseñando software para futuras reutilizaciones<span class="citation">[26-29]</span>.</p>
+                <h3>Estándares</h3>
+                <p>Ya sean externos (organizaciones internacionales) o internos (corporativos), los estándares afectan directamente la construcción, incluyendo documentación, modelado (UML) y codificación<span class="citation">[30, 31]</span>.</p>
+                <h3>Abstracción de Datos</h3>
+                <p>Característica del código fuente que representa la información de forma similar a su significado, ocultando detalles de implementación, haciendo los programas un 30% más fáciles de entender<span class="citation">[31]</span>.</p>
+                <h3>Programación Defensiva y Manejo de Errores</h3>
+                <p>Protege las rutinas de entradas inválidas y codifica las condiciones de error que puedan surgir, usando aserciones y manejo de excepciones para aumentar la fiabilidad del software<span class="citation">[32-34]</span>.</p>
+            </section>
+
+            <section class="section">
+                <h2>Lenguajes de Construcción</h2>
+                <p>Un lenguaje de construcción es un lenguaje que puede ser utilizado para controlar el comportamiento de una computadora, facilitando la tarea de programación<span class="citation">[35, 36]</span>.</p>
+                <ul>
+                    <li><strong>Tipos:</strong> Lenguajes de programación de propósito general, lenguajes de configuración y lenguajes de toolkit<span class="citation">[13]</span>.</li>
+                    <li><strong>Factores en la Elección:</strong> Tamaño del lenguaje, ambigüedades, documentación, portabilidad, rendimiento, consumo de memoria, librerías comunes, entornos de desarrollo y tamaño/calidad de la comunidad de usuarios<span class="citation">[37-41]</span>.</li>
+                    <li><strong>Productividad:</strong> Los lenguajes de alto nivel como C++, Java, Smalltalk y Visual Basic, rinden entre 5 y 15 veces más productividad, fiabilidad, simplicidad y comprensibilidad que los lenguajes de bajo nivel<span class="citation">[13]</span>.</li>
+                </ul>
+            </section>
+
+            <section class="section">
+                <h2>La Construcción en el Ciclo de Vida del Desarrollo de Software (SDLC)</h2>
+                <p>La construcción se integra en los ciclos de vida del software de diferentes maneras, dependiendo del modelo de desarrollo utilizado<span class="citation">[34, 42]</span>:</p>
+                <ul>
+                    <li>En modelos <strong class="highlight">secuenciales</strong> (como el Modelo en Cascada), la construcción es una fase separada que ocurre después de que el diseño se ha completado extensivamente<span class="citation">[34, 43]</span>.</li>
+                    <li>En modelos <strong class="highlight">iterativos</strong> (como Agile, Prototipos Evolutivos o Programación Extrema), las actividades de construcción se entrelazan o superponen con las de diseño y pruebas dentro de iteraciones cortas<span class="citation">[34, 42]</span>.</li>
+                </ul>
+            </section>
+
+            <section class="section">
+                <h2>Calidad en la Construcción del Software</h2>
+                <p>La calidad en la construcción es el conjunto de cualidades que caracterizan al software y que determinan su utilidad y existencia, incluyendo eficiencia, flexibilidad, corrección, confiabilidad, mantenibilidad, portabilidad, usabilidad, seguridad e integridad<span class="citation">[44]</span>.</p>
+                <ul>
+                    <li><strong>Importancia:</strong> Una construcción cuidadosa es crucial para crear software seguro y confiable. Los errores son menos costosos si se detectan en las fases de desarrollo y control de calidad que una vez instalados en ambientes productivos<span class="citation">[45, 46]</span>.</li>
+                    <li><strong>Principios SOLID:</strong> (Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, Dependency Inversion) son fundamentales para desarrollar un software eficaz, robusto y estable, con código limpio, flexible, reutilizable, mantenible y escalable. Promueven una <strong class="highlight">alta cohesión</strong> y un <strong class="highlight">bajo acoplamiento</strong><span class="citation">[47-53]</span>.</li>
+                    <li><strong>Control de Calidad (QC) y Aseguramiento de Calidad (QA):</strong> El control de calidad comprende la validación de requerimientos y el aseguramiento de calidad define y controla el cumplimiento de los procesos de desarrollo de software<span class="citation">[54, 55]</span>.</li>
+                    <li><strong>Detección de Defectos:</strong> Las inspecciones formales de código tienen una tasa promedio de detección de defectos del 60% y pueden ser seis veces más rentables para detectar defectos de diseño que las pruebas<span class="citation">[11]</span>.</li>
+                </ul>
+            </section>
+        </main>
+
+        <footer>
+            <p>Infografía basada en información recopilada de diversas fuentes sobre Ingeniería y Construcción de Software.</p>
+            <p>Para consultar las referencias completas, por favor, remítase a los documentos fuente originales citados.</p>
+        </footer>
+    </div>
+</body>
+</html>
